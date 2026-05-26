@@ -18,7 +18,7 @@
 <color=yellow>⚠</color><color=red> АКТИВИРОВАН ГЕНЕРАТОР </color><color=yellow>⚠</color>
 <color=green>🔓</color> РАЗБЛОКИРОВАТЬ ДВЕРИ
 <color=#9090fe>⬆️</color> ОТКРЫТЬ КАРТУ КОМПЛЕКСА
-<size=125%><color=#ff0000>❌</color></size> ЗАКРЫТЬ 
+<size=115%><color=#ff0000>❌</color></size> ЗАКРЫТЬ 
 <color=#f5eb9c>ЗОНА ЛЁГКОГО СОДЕРЖАНИЯ🔼</color>
 <color=#ca2642>ЗОНА ТЯЖЁЛОГО СОДЕРЖАНИЯ🔽</color>
 <color=#bcfab2>ВХОДНАЯ ЗОНА ◀️</color>
@@ -78,7 +78,7 @@ $🎥 СКАНЕР НАРУШЕНИЙ$ теперь доступен — выб�
 <color=#9090fe>⬇️</color> ВЕРНУТЬСЯ К КАРТЕ
 <color=#ffa500>🎥 СКАНЕР НАРУШЕНИЙ</color> - <color=yellow>[cnt]</color> зона(ы)
 ВЫБРАННЫЕ ЗОНЫ: <color=yellow>[cnt]</color>
-ВЫБРАННЫЕ ЗОНЫ: <color=yellow>0</color>\n <size=75%><color=orange>[ВЫБЕРИТЕ ХОТЯ БЫ ОДНУ ЗОНУ, ЧТОБЫ НАЧАТЬ СКАНИРОВАНИЕ]</color></size>
+ВЫБРАННЫЕ ЗОНЫ: <color=yellow>0</color>
 Результат сканирования: $Стационарные цели не обнаружены$.
 Повторная попытка через <color=yellow>[time]</color> секунд...
 Результат сканирования:$[role]$обнаружен в <color=yellow>‘$[camera_name]$’</color> <color=#823a35>([zone])</color>.

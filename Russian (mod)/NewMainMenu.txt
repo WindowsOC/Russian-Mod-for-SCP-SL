@@ -6,7 +6,7 @@
 <color=#005485>✳️ <b>|</b></color> Интернет
 <color=#f2ff61>★ <b>|</b></color> Любимые
 <color=red>✔️ <b>|</b></color> Официальные
-<color=orange>➡️ <b>|</b></color> Истории
+<color=orange>➡️ <b>|</b></color> История
 <color=#4d02b0>❤️ <b>|</b></color> Друзья
 Поиск по названию
 Создать\nСервер
