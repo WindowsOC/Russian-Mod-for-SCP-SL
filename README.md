@@ -16,50 +16,46 @@ SCP Secret Laboratory English Mod (by AdasiekJ and KappaDominikk ) for Russian P
 
 ![Снимок экрана 2024-08-29 142522](https://github.com/user-attachments/assets/1777eaf3-99f1-4235-9310-452a21711ee6)
 
-2. В настройках игры вам нужно перейти в раздел "<b>Интерфейс</b>", а затем изменить язык игры на "<b>Russian Mod</b>"
+2. В настройках игры вам нужно перейти в раздел "<b>Интерфейс</b>", а затем изменить язык игры на "<b>Russian Mod (Русский)</b>"
 
-   <hr>
+<hr>
 
-   ![image](https://github.com/user-attachments/assets/ce192243-3e8a-42b4-a62f-0b4133781372)
+<img width="930" height="436" alt="image" src="https://github.com/user-attachments/assets/c7ccc612-1b4d-4c8b-9156-561c1cb3a6cf" />
 
 3. Перезапустите игру и наслаждайтесь переводом!
 
-   <hr>
+<hr>
 
 # 🔍 **Предпросмотр:**
 > **Главное Меню**:
 
-> ![Снимок экрана 2024-11-25 172630](https://github.com/user-attachments/assets/895ef4a2-b67b-4370-b393-e78ae229757e)
+<img width="1862" height="158" alt="image" src="https://github.com/user-attachments/assets/63f3d738-4ced-4c4f-a249-c22c850cf6d7" />
 
->![Снимок экрана 2024-11-25 172649](https://github.com/user-attachments/assets/368ac7e3-d89c-4c17-8ffc-8fa41061d8eb)
-
+<img width="1054" height="249" alt="image" src="https://github.com/user-attachments/assets/2fd94dd5-9395-4a15-8c96-dbfd129669c8" />
 
  
 > **Загрузочный Экран/Подсказки**:
 
-> ![Снимок экрана 2024-11-25 172702](https://github.com/user-attachments/assets/6f4b20e5-20a8-422d-855a-96a599772509)
+<img width="1919" height="1079" alt="Снимок экрана 2026-07-28 132306" src="https://github.com/user-attachments/assets/704772c2-1300-47ef-800d-b573b7b8a5db" />
+
 
 > **Информация о Классе**:
 
-> ![Снимок экрана 2024-12-01 221522](https://github.com/user-attachments/assets/1d5ebb0c-fb66-44ca-b6c7-30fd0fdb66a1)
+<img width="835" height="632" alt="Снимок экрана 2026-07-28 132546" src="https://github.com/user-attachments/assets/59e6d004-80bf-425b-9993-f5dd97a7adc5" />
 
 > **Админ Панель**:
 
-> ![Снимок экрана 2024-11-25 173422](https://github.com/user-attachments/assets/396718e4-e5ca-4b93-9cea-2dd93d4fa742)
+<img width="731" height="557" alt="Снимок экрана 2026-07-28 133216" src="https://github.com/user-attachments/assets/a4e51734-c079-452e-a854-c7a308829379" />
 
 > **SCP's**:
 
-> ![Снимок экрана 2024-11-25 173706](https://github.com/user-attachments/assets/0ff7b2bc-9d41-4786-972e-e70db810fd3c)
+<img width="1919" height="1079" alt="Снимок экрана 2026-07-28 133335" src="https://github.com/user-attachments/assets/1bfd5518-80db-48ed-a725-fcde273ebd15" />
 
-> ![image](https://github.com/user-attachments/assets/ab130f32-4d45-47e9-b3f1-efef50520fbb)
+<img width="1919" height="1079" alt="Снимок экрана 2026-07-28 133355" src="https://github.com/user-attachments/assets/0acf54a0-e8b1-40b5-a7f0-e1d08b113626" />
 
->![image](https://github.com/user-attachments/assets/c667a475-f8ca-4497-8003-b89774e9d844)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/38918662-55e3-4846-a8a1-144d3d38de5a" />
 
->![image](https://github.com/user-attachments/assets/7bf5b4af-eda1-4bae-8321-b41af09f90bb)
-
->![Снимок экрана 2024-12-01 221726](https://github.com/user-attachments/assets/6541f5a8-0603-481a-b84a-f6b3d2c002d8)
-
-
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7017707a-e346-4bde-afcf-71302fec7ad0" />
 
  
 ## **Original by: Adasiek & Dominikk (Thanks for the mod)**
