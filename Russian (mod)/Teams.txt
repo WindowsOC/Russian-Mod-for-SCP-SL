@@ -4,4 +4,4 @@
 <color=#FFFF7C>🔬 <b>Ученые</b></color>
 <color=#FF8E00>📋 <b>Класс-Д Персонал</b></color>
 💀 Умершие
-<color=#ff00b0>❓</color>
+<color=#ff00b0>❓ Неклассифицированные</color>

@@ -1,8 +1,9 @@
 <color=#550081>🎮</color> Геймплей
 <color=#6f6f6f>🔫</color> Оружие
 <color=orange>🏃</color> Движение
-<color=#616161>🔲</color> Горячие клавиши
+<color=#616161>🔲</color> Клавиши
 <color=#ff00d3>🎤</color> Коммуникация
 💾 Система
 Неназначаемые
 <color=#00a8ff>「SCP-079」</color>
+<color=#3af03d>「SCP-953」</color>
